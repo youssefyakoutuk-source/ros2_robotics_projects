@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>udemy_ros2_pkg</name>
+  <version>0.0.0</version>
+  <description>ROS 2 package for robotics, services, actions and Gazebo simulation</description>
+
+  <maintainer email="youssef@example.com">youssef</maintainer>
+  <license>MIT</license>
+
+  <!-- Build system -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- Custom ROS 2 interfaces -->
+  <build_depend>rosidl_default_generators</build_depend>
+  <exec_depend>rosidl_default_runtime</exec_depend>
+
+  <!-- ROS 2 dependencies -->
+  <depend>rclpy</depend>
+  <depend>action_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>std_msgs</depend>
+
+  <!-- Gazebo Classic -->
+  <exec_depend>gazebo_ros</exec_depend>
+
+  <!-- Camera and image processing -->
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+
+  <!-- Interface package group -->
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
